@@ -6,13 +6,13 @@ Selenium: 4.45.0 --- Update date: Jun 17, 2026
 
 IE Driver: 4.14.0 --- Update date: Oct 15, 2023
 
-Chrome Driver: 149.0.7827.155 --- Update date: Jun 17, 2026
+Chrome Driver: 159.0.8154.59 --- Update date: Dec 11, 2026
 
 Google Chrome won't support Windows 7 and 8.1 after v109.0.5414.120. Also v109.0.5414.120 is the last version on Windows 7 and 8.1!
 
-Gecko Driver: 0.37.0 --- Update date: Apr 18, 2025
+Gecko Driver: 0.37.1 --- Update date: Dec 11, 2025
 
-Edge Driver: 149.0.4022.69 --- Update date: Jun 17, 2026
+Edge Driver: 159.0.4402.55 --- Update date: Dec 11, 2026
 
 Microsoft Edge won't support Windows 7 and 8.1 after v109.0.1518.78. Also v109.0.1518.78 is the last version on Windows 7 and 8.1!
 
